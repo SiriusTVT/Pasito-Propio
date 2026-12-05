@@ -1,0 +1,13 @@
+import { montar } from './montar.jsx';
+
+function Emociones() {
+  const tema = new URLSearchParams(location.search).get('tema');
+  const catalogo = 'clases-magistrales.html' + (tema ? '?' + new URLSearchParams({ tema }) : '');
+  return <>
+<header className="wrap"><a className="marca" href="index.html#inicio"><span className="brote" aria-hidden="true">❧</span><span>Pasito Propio<small>Stephanía Camacho Guzmán</small></span></a><a className="linea" data-volver-al-catalogo="" href={catalogo}>Ver todas las clases</a></header>
+<main><div className="cabecera-clase"><div className="wrap"><p className="kicker">Conversaciones en familia</p><h1>Palabras para lo que siento</h1><p>Ensaya una conversación que ayude al niño a contar su día con sus propias palabras.</p></div></div>
+<div className="lectura-clase"><p><strong>Qué necesitas</strong><br />Papel, lápices de colores y un momento tranquilo para conversar.</p><nav aria-label="Lecciones de la clase"><ol><li><a href="#leccion-1">Partir de una escena</a></li><li><a href="#leccion-2">Probar una palabra</a></li><li><a href="#leccion-3">Preguntar qué necesita</a></li></ol></nav><section id="leccion-1" className="leccion"><p className="kicker">Lección 1 de 3</p><h2>Partir de una escena</h2><p>Elige un momento cotidiano, como la caída de una torre de bloques. Describe lo que se vio y abre espacio: «La torre se cayó justo al terminar. ¿Cómo fue eso para ti?».</p><aside><strong>Para probar</strong><p>Evita adivinar la respuesta. Si el niño quiere, puede dibujar la escena en lugar de explicarla.</p></aside></section><section id="leccion-2" className="leccion"><p className="kicker">Lección 2 de 3</p><h2>Probar una palabra</h2><p>Si le cuesta nombrar lo que sintió, ofrece dos posibilidades con margen para corregirte: «¿Fue sorpresa, rabia o algo distinto?». Escucha la palabra que elija y úsala al responder.</p><aside><strong>Para probar</strong><p>Si dice «rabia», puedes contestar: «Te dio rabia que se cayera después de trabajar tanto». Dale tiempo para añadir o cambiar algo.</p></aside></section><section id="leccion-3" className="leccion"><p className="kicker">Lección 3 de 3</p><h2>Preguntar qué necesita</h2><p>Invítalo a elegir qué hacer a continuación. Una pregunta pequeña suele ser más fácil de responder: «¿Quieres que me siente contigo o prefieres que recojamos juntos?».</p><aside><strong>Para probar</strong><p>En otro momento, intercambien los papeles. Tú cuentas una experiencia breve y dejas que él te pregunte cómo te sentiste.</p></aside></section><a className="boton" data-volver-al-catalogo="" href={catalogo}>Volver a las clases</a></div></main>
+  </>;
+}
+
+montar(<Emociones />);

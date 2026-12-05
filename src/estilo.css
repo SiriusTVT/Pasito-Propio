@@ -126,3 +126,13 @@
 .biblioteca .carteles { margin-top: .8rem; }
 .filtros-clases[hidden], .clase-cartel[hidden] { display: none; }
 header nav [aria-current="page"] { text-decoration: underline; text-underline-offset: .3em; }
+
+.reel{padding-block:3rem;text-align:center}.reel .instagram-media{width:100%!important;max-width:540px!important;min-width:0!important;margin:1.5rem auto 0!important}.instagram-perfil{display:inline-flex;align-items:center;gap:.5rem}
+.reel h2 {
+  font-family: "Trebuchet MS", ui-rounded, system-ui, sans-serif;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -.035em;
+  color: var(--tinta);
+}

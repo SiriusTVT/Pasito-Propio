@@ -1,0 +1,13 @@
+import { montar } from './montar.jsx';
+
+function Bloques() {
+  const tema = new URLSearchParams(location.search).get('tema');
+  const catalogo = 'clases-magistrales.html' + (tema ? '?' + new URLSearchParams({ tema }) : '');
+  return <>
+<header className="wrap"><a className="marca" href="index.html#inicio"><span className="brote" aria-hidden="true">❧</span><span>Pasito Propio<small>Stephanía Camacho Guzmán</small></span></a><a className="linea" data-volver-al-catalogo="" href={catalogo}>Ver todas las clases</a></header>
+<main><div className="cabecera-clase"><div className="wrap"><p className="kicker">Juego y aprendizaje</p><h1>Aprender con las manos</h1><p>Convierte un puñado de bloques en una conversación sobre cómo probar una idea.</p></div></div>
+<div className="lectura-clase"><p><strong>Qué necesitas</strong><br />Un puñado de piezas grandes adecuadas para la edad y dos objetos que sirvan de orillas.</p><nav aria-label="Lecciones de la clase"><ol><li><a href="#leccion-1">Antes de construir</a></li><li><a href="#leccion-2">Una prueba a la vez</a></li><li><a href="#leccion-3">Contar cómo lo hicimos</a></li></ol></nav><section id="leccion-1" className="leccion"><p className="kicker">Lección 1 de 3</p><h2>Antes de construir</h2><p>Propón un reto pequeño: construir un puente que una las dos orillas. Deja que el niño decida la distancia y elija las piezas. Pregunta «¿Por dónde quieres empezar?» y espera su respuesta antes de mover una pieza.</p><aside><strong>Para probar</strong><p>Si señala un bloque sin hablar, acércaselo. También se puede participar señalando, dibujando o construyendo.</p></aside></section><section id="leccion-2" className="leccion"><p className="kicker">Lección 2 de 3</p><h2>Una prueba a la vez</h2><p>Cuando el puente esté listo, hagan pasar una pieza por encima. Si el puente se mueve, describe lo que viste: «Este extremo se bajó». Invita al niño a cambiar una sola cosa y a probar otra vez.</p><aside><strong>Para probar</strong><p>Prueben qué pasa cuando las orillas están más cerca. Después, vuelvan a la distancia inicial para comparar.</p></aside></section><section id="leccion-3" className="leccion"><p className="kicker">Lección 3 de 3</p><h2>Contar cómo lo hicimos</h2><p>Invita al niño a mostrar su puente a otra persona. Puede reconstruirlo, dibujarlo o contar la historia en tres momentos: el primer intento, el cambio y el resultado.</p><aside><strong>Para probar</strong><p>Cierra con una pregunta concreta: «Si tuvieras una pieza más, ¿dónde la pondrías?».</p></aside></section><a className="boton" data-volver-al-catalogo="" href={catalogo}>Volver a las clases</a></div></main>
+  </>;
+}
+
+montar(<Bloques />);

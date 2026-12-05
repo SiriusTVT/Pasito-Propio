@@ -1,9 +1,9 @@
 # Pasito Propio
 
-Sitio de psicología educativa y actividades para familias de Stephanía Camacho Guzmán.
+Sitio de psicología educativa de Stephanía Camacho Guzmán, construido con React y Vite.
 
-## Vista local
+Con Node.js 22 y npm, ejecuta `npm ci` y luego `npm run dev` para iniciar el servidor local.
+Edita los componentes y estilos en `src/` y las imágenes en `public/`.
 
-Abre `dist/index.html` en tu navegador. También puedes ejecutar `python -m http.server 8000 --directory dist` desde la raíz y visitar `http://localhost:8000`.
-
-La carpeta `dist/` contiene las páginas HTML, los estilos y las imágenes del sitio.
+`npm run build` genera las cinco páginas en `dist/`, listas para el alojamiento estático.
+Usa `npm run preview` para revisar la compilación antes de publicarla.

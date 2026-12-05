@@ -1,0 +1,13 @@
+import { montar } from './montar.jsx';
+
+function Lectura() {
+  const tema = new URLSearchParams(location.search).get('tema');
+  const catalogo = 'clases-magistrales.html' + (tema ? '?' + new URLSearchParams({ tema }) : '');
+  return <>
+<header className="wrap"><a className="marca" href="index.html#inicio"><span className="brote" aria-hidden="true">❧</span><span>Pasito Propio<small>Stephanía Camacho Guzmán</small></span></a><a className="linea" data-volver-al-catalogo="" href={catalogo}>Ver todas las clases</a></header>
+<main><div className="cabecera-clase"><div className="wrap"><p className="kicker">Lectura compartida</p><h1>Un cuento, dos voces</h1><p>Practica cómo dar espacio a la voz del niño mientras leen e inventan juntos.</p></div></div>
+<div className="lectura-clase"><p><strong>Qué necesitas</strong><br />Un cuento ilustrado que el niño elija y un lugar donde ambos puedan ver las páginas.</p><nav aria-label="Lecciones de la clase"><ol><li><a href="#leccion-1">Escoger dónde detenerse</a></li><li><a href="#leccion-2">Leer dejando espacio</a></li><li><a href="#leccion-3">Inventar otro final</a></li></ol></nav><section id="leccion-1" className="leccion"><p className="kicker">Lección 1 de 3</p><h2>Escoger dónde detenerse</h2><p>Miren la portada y busquen algo que les dé curiosidad. Deja que el niño decida en qué detalle fijarse. Puedes comenzar tú: «Me intriga esa puerta tan pequeña».</p><aside><strong>Para probar</strong><p>Antes de leer, inventen una pregunta sobre la ilustración. Guárdenla para el final.</p></aside></section><section id="leccion-2" className="leccion"><p className="kicker">Lección 2 de 3</p><h2>Leer dejando espacio</h2><p>Lee un fragmento corto. En una escena que despierte interés, haz una pausa. Ofrece la palabra sin convertir la lectura en un cuestionario: «Yo creo que está buscando a alguien. ¿Cómo lo ves tú?».</p><aside><strong>Para probar</strong><p>Si prefiere seguir escuchando, continúa. En la página siguiente puede elegir un sonido o señalar su personaje favorito.</p></aside></section><section id="leccion-3" className="leccion"><p className="kicker">Lección 3 de 3</p><h2>Inventar otro final</h2><p>Vuelvan a una decisión del personaje. Imaginen qué habría cambiado si hubiera elegido otro camino. Tú propones la primera frase y el niño puede completar la segunda con palabras, gestos o un dibujo.</p><aside><strong>Para probar</strong><p>Al terminar, vuelvan a la pregunta de la portada. Pueden responderla juntos o dejarla abierta para otro cuento.</p></aside></section><a className="boton" data-volver-al-catalogo="" href={catalogo}>Volver a las clases</a></div></main>
+  </>;
+}
+
+montar(<Lectura />);
